@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html><html class="light" lang="th" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e3e2e0",
+                        "on-primary": "#ffffff",
+                        "outline": "#83746d",
+                        "inverse-surface": "#2f312f",
+                        "outline-variant": "#d5c3ba",
+                        "on-secondary-container": "#635f7b",
+                        "on-error-container": "#93000a",
+                        "surface": "#faf9f6",
+                        "primary-container": "#ffcbad",
+                        "primary": "#7c563e",
+                        "primary-fixed": "#ffdbc8",
+                        "secondary-fixed": "#e5deff",
+                        "tertiary": "#30685c",
+                        "surface-container-high": "#e9e8e5",
+                        "on-tertiary-fixed": "#00201b",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1a",
+                        "inverse-on-surface": "#f2f1ee",
+                        "secondary-container": "#e2dcfd",
+                        "tertiary-container": "#a8e1d2",
+                        "on-primary-fixed-variant": "#623f28",
+                        "primary-fixed-dim": "#eebc9f",
+                        "inverse-primary": "#eebc9f",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#1b1830",
+                        "on-surface-variant": "#50443e",
+                        "surface-container": "#efeeeb",
+                        "surface-container-low": "#f4f3f1",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#dbdad7",
+                        "surface-tint": "#7c563e",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-tertiary-container": "#2e665a",
+                        "on-tertiary-fixed-variant": "#135045",
+                        "on-surface": "#1a1c1a",
+                        "on-secondary-fixed-variant": "#47445e",
+                        "tertiary-fixed": "#b4eedf",
+                        "secondary-fixed-dim": "#c8c3e3",
+                        "on-primary-container": "#7a543c",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#faf9f6",
+                        "on-primary-fixed": "#2f1403",
+                        "secondary": "#5f5b77",
+                        "tertiary-fixed-dim": "#99d2c3",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "background": "#faf9f6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "container-padding": "20px",
+                        "sm": "8px",
+                        "unit": "4px",
+                        "gutter": "16px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Quicksand"],
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Quicksand"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Quicksand"],
+                        "body-lg": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface-bright dark:bg-surface-dim shadow-[0_8px_24px_rgba(124,86,62,0.08)] flex justify-between items-center px-container-padding h-16">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="pets">pets</span>
+<span class="font-headline-md text-headline-md text-primary">MeowMind</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a href="index.html" class="font-label-md text-on-surface-variant px-4 py-2 rounded-full">Home</a>
+
+<a href="services.html" class="font-label-md text-primary font-bold px-4 py-2 rounded-full">Services</a>
+
+<a href="booking.html" class="font-label-md text-on-surface-variant px-4 py-2 rounded-full">Booking</a>
+
+<a href="dashboard.html" class="font-label-md text-on-surface-variant px-4 py-2 rounded-full">Dashboard</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="menu">menu</span>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-container-padding max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="text-center mb-16">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-4">เลือกแผนที่ใช่สำหรับเจ้าเหมียวของคุณ</h1>
+<p class="font-body-lg text-secondary max-w-2xl mx-auto">ยกระดับการดูแลแมวของคุณด้วยเทคโนโลยี AI และความรักที่เหนือระดับในสไตล์รีสอร์ตสุดหรู</p>
+</section>
+<!-- Pricing Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<!-- Standard Plan -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_24px_rgba(124,86,62,0.08)] flex flex-col border border-transparent hover:border-primary-container transition-all">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="standard_stay">short_stay</span>
+<h3 class="font-headline-md text-headline-md text-primary">Standard</h3>
+<div class="mt-4 flex items-baseline">
+<span class="font-headline-lg text-headline-lg">฿450</span>
+<span class="text-on-surface-variant ml-2">/ คืน</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">ห้องพักรวมอากาศถ่ายเทสะดวก</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">อาหารพรีเมียม 2 มื้อ</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">อัปเดตรูปภาพวันละ 1 ครั้ง</span>
+</li>
+<li class="flex items-center gap-3 text-on-surface-variant/40">
+<span class="material-symbols-outlined text-[20px]" data-icon="cancel">cancel</span>
+<span class="font-body-md">กล้องวงจรปิดส่วนตัว</span>
+</li>
+</ul>
+<a href="booking.html" class="block w-full text-center py-4 rounded-full bg-secondary-container text-on-secondary-container font-label-md hover:scale-95 transition-transform">
+    จองห้องพัก
+</a>
+</div>
+<!-- Smart AI Plan (Most Popular) -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_32px_rgba(124,86,62,0.12)] flex flex-col border-2 border-primary-container relative scale-105">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                    ยอดนิยมที่สุด
+                </div>
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="smart_toy">smart_toy</span>
+<h3 class="font-headline-md text-headline-md text-primary">Smart AI</h3>
+<div class="mt-4 flex items-baseline">
+<span class="font-headline-lg text-headline-lg">฿750</span>
+<span class="text-on-surface-variant ml-2">/ คืน</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md font-bold">AI ตรวจจับสุขภาพและอารมณ์ 24 ชม.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">ห้องพักเดี่ยวระบบปิด</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">รายงานพฤติกรรมผ่านแอปพลิเคชัน</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">น้ำพุแมวระบบกรอง 5 ชั้น</span>
+</li>
+</ul>
+<a href="booking.html" class="block w-full text-center py-4 rounded-full bg-primary text-on-primary font-label-md hover:scale-95 transition-transform shadow-md">
+    จองห้องระบบ Ai
+</a>
+</div>
+<!-- Premium Private Plan -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_8px_24px_rgba(124,86,62,0.08)] flex flex-col border border-transparent hover:border-primary-container transition-all">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="star">star</span>
+<h3 class="font-headline-md text-headline-md text-primary">Premium Private</h3>
+<div class="mt-4 flex items-baseline">
+<span class="font-headline-lg text-headline-lg">฿1,200</span>
+<span class="text-on-surface-variant ml-2">/ คืน</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">ห้องส่วนตัวขนาดใหญ่ (Cat Penthouse)</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">AI Monitoring &amp; Live Camera 24/7</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">บริการเล่นกับแมวส่วนตัว 30 นาที</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[20px]" data-icon="check_circle">check_circle</span>
+<span class="font-body-md">Cat Spa &amp; Aroma Therapy</span>
+</li>
+</ul>
+<a href="booking.html" class="block w-full text-center py-4 rounded-full bg-secondary-container text-on-secondary-container font-label-md hover:scale-95 transition-transform">
+    จองห้องพรีเมียม
+</a>
+</div>
+</div>
+<!-- Add-on Services Grid -->
+<section>
+<div class="flex items-center gap-4 mb-8">
+<div class="h-[2px] bg-outline-variant flex-grow"></div>
+<h2 class="font-headline-md text-headline-md text-primary">บริการเสริมพิเศษ (Add-ons)</h2>
+<div class="h-[2px] bg-outline-variant flex-grow"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Grooming Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container transition-colors cursor-pointer">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="content_cut">content_cut</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-primary mb-2">ตัดแต่งขน (Grooming)</h4>
+<p class="font-body-md text-on-surface-variant mb-4">เริ่มต้น ฿350</p>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="add_circle">add_circle</span>
+</div>
+<!-- Nail Clipping Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container transition-colors cursor-pointer">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="healing">healing</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-primary mb-2">ตัดเล็บ (Nail Clipping)</h4>
+<p class="font-body-md text-on-surface-variant mb-4">฿120 / ครั้ง</p>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="add_circle">add_circle</span>
+</div>
+<!-- Cat Spa Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container transition-colors cursor-pointer">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="soap">soap</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-primary mb-2">อาบน้ำสปา (Cat Spa)</h4>
+<p class="font-body-md text-on-surface-variant mb-4">เริ่มต้น ฿500</p>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="add_circle">add_circle</span>
+</div>
+<!-- Vet Checkup Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container transition-colors cursor-pointer">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="medical_services">medical_services</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-primary mb-2">ตรวจสุขภาพเบื้องต้น</h4>
+<p class="font-body-md text-on-surface-variant mb-4">฿250 / ครั้ง</p>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="add_circle">add_circle</span>
+</div>
+</div>
+</section>
+<!-- Visual Anchor Section -->
+<section class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="rounded-xl overflow-hidden shadow-lg aspect-video relative group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A luxurious, high-end cat hotel room interior with soft peach and lavender ambient lighting. The space features modern minimalist climbing structures made of light-toned wood, a plush circular velvet bed, and a sleek AI monitoring camera mounted subtly in the corner. A content British Shorthair cat is lounging peacefully near a window with soft morning sunlight streaming in, creating a warm, cozy, and sophisticated atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ2cTMTDaPDhQknz99dtZ4Fx6wJmyn3z7ShBr4ha0-Q3TFefRottCFco-zt7vV837QgV24b1Ns3Nx2BFZZsH3K4uQ8A8t11v_gI5buuG4Q5rhAfRBobrGdEIi5NUagVe_C27CqIuKXSlbgxXqDuRL9oZ8dYSwZ8AJ2gWMEmCbmUck7Otife1dGbK2Ea0Z2k4BJwowc7r4yVcgCjxJhJe_k3TP0S5gId64PQELi3lNK07j-y1z5uZkISaLbz1hGv1Sq-kzLUtNFalsV">
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">ความปลอดภัยที่ตรวจสอบได้จากทุกที่</h2>
+<p class="font-body-lg text-secondary mb-8">
+                    ด้วยระบบ MeowMind AI อัจฉริยะ เราไม่ได้แค่ดูแลเรื่องความปลอดภัย แต่เราวิเคราะห์ความสุขของแมวคุณผ่านพฤติกรรมการกิน การนอน และกิจกรรมในแต่ละวัน ข้อมูลทั้งหมดจะถูกส่งตรงถึงมือถือคุณแบบ Real-time
+                </p>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="verified_user" data-weight="fill">verified_user</span>
+<span class="font-label-md">Certified Staff</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="videocam" data-weight="fill">videocam</span>
+<span class="font-label-md">Live Streams</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active" data-weight="fill">notifications_active</span>
+<span class="font-label-md">AI Alerts</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Hidden on desktop, visible on mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center pt-2 pb-safe px-4 bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_24px_rgba(124,86,62,0.08)] z-50 rounded-t-lg">
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="rebase_edit">rebase_edit</span>
+<span class="font-label-sm text-label-sm">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-label-sm">Booking</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</a>
+</nav>
+<!-- FAB (Suppressed on this page as per rules for Services/Details) -->
+</body>
+</html>
